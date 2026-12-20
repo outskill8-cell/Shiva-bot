@@ -42,3 +42,39 @@ Na primeira execução local, o programa pergunta o modo e o número no terminal
 
 ## Segurança
 Nunca publiques o código de pareamento, QR, credenciais, `sessao/`, `.env` ou `dados/db.json`. Se algum segredo for exposto, revoga-o/gera outro. A disponibilidade 24/7 depende do serviço, do plano e do volume persistente.
+
+## 📲 Instalação no Termux (Android)
+
+1. Instala o Termux (de preferência pelo F-Droid).
+
+2. Cola estes comandos, um de cada vez:
+
+pkg update -y && pkg upgrade -y
+pkg install git nodejs ffmpeg -y
+git clone https://github.com/outskill8-cell/Shiva-bot
+cd Shiva-bot
+npm install
+
+3. Inicia o bot:
+
+node index.js
+
+4. Escolhe a ligação por código, digita o teu número com 258 e,
+   no WhatsApp, vai a Aparelhos conectados > Conectar com número
+   de telefone e põe o código.
+
+## 🔄 Manter o bot ligado
+
+pkg install tmux -y
+tmux new -s bot
+node index.js
+
+Para sair sem desligar: CTRL + B e depois D.
+
+## 📦 Sem Git
+
+Toca em Code > Download ZIP, extrai o ficheiro e entra na pasta
+pelo Termux com: cd /sdcard/Download/Shiva-bot-main
+
+## ⚠️ Importante
+Nunca partilhes a pasta de sessão do bot.
